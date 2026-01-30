@@ -1,0 +1,160 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("./pexels-nano-erdozain-120534369-29122096.jpg");
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 16px;
+    overflow: hidden;
+    font-family: cormorant, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    margin-top: 100px;
+}
+
+nav button{
+    z-index: 1;
+    padding: 5px 15px;
+    font-size: 1.75rem;
+    background-color: transparent;
+    color: whitesmoke;
+    border: none;
+    font-family: cormorant, sans-serif;
+    position: relative;
+    background: none;
+    cursor: pointer
+}
+
+nav button::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background-color: whitesmoke;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+nav button:hover::after, nav button.active::after{
+    transform: scaleX(1);
+}
+
+.restaurant-details{
+    justify-content: center;
+    padding: 0;
+    align-items: center;
+}
+
+.restaurant-details h1{
+    font-size: 5rem;
+    margin-bottom: 40px;
+}
+
+.restaurant-details h3{
+    font-style: italic;
+    font-size: 1.75rem;
+    letter-spacing: 2px;
+}
+
+.content-container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* MENU STYLING */
+
+#content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    inset: 0;
+}
+
+.menu, .restaurant-details, .about{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    color: whitesmoke;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.798);
+    height: 450px;
+    width: 700px;
+    overflow: scroll;
+    margin-top: 100px;
+    z-index: 1;
+    backdrop-filter: blur(3px);
+    background-color: rgba(207, 207, 226, 0.094);
+    border-radius: 30px;
+}
+
+.menu{
+    padding: 80px 50px 20px 50px; 
+}
+
+.food-item p{
+    font-style: italic;
+    font-size: 1rem;
+}
+
+.menu h1{
+    font-size: 4rem;
+    margin-bottom: 50px;
+}
+
+.menu h2{
+    font-size: 2rem;
+    margin: 40px 0;
+}
+
+.food-item h3{
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.food-item{
+    margin: 30px 0;
+}
+
+/* About styling */
+
+.about{
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.about h1{
+    font-size: 4rem;
+    margin-bottom: 50px;
+}
+
+.about p{
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
